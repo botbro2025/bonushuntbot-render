@@ -1,0 +1,389 @@
+2026-03-23 10:40:56,184 - googlesheets - ERROR - Ошибка Sheets: APIError: [403]: Request had insufficient authentication scopes.
+2026-03-23 10:40:56,190 - gemini - INFO - Gemini сервис готов
+2026-03-23 10:40:56,193 - __main__ - INFO - Запуск BonusHuntBot...
+2026-03-23 11:02:39,483 - googlesheets - ERROR - Ошибка Sheets: APIError: [403]: Request had insufficient authentication scopes.
+2026-03-23 11:02:39,486 - gemini - INFO - Gemini сервис готов
+2026-03-23 11:02:39,487 - __main__ - INFO - Запуск BonusHuntBot...
+2026-03-23 11:11:24,606 - gemini - ERROR - Gemini генерация ошибка: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-24 13:15:29,962 - googlesheets - ERROR - Ошибка Sheets: APIError: [403]: Request had insufficient authentication scopes.
+2026-03-24 13:15:29,962 - gemini - INFO - Gemini сервис готов
+2026-03-24 13:15:29,962 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 13:15:58,582 - gemini - ERROR - Gemini генерация ошибка: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-24 13:23:57,697 - googlesheets - ERROR - Ошибка Sheets: APIError: [403]: Request had insufficient authentication scopes.
+2026-03-24 13:23:57,700 - gemini - INFO - Gemini сервис готов
+2026-03-24 13:23:57,700 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 13:36:02,744 - googlesheets - ERROR - Ошибка Sheets: APIError: [403]: Request had insufficient authentication scopes.
+2026-03-24 13:36:02,744 - gemini - INFO - Gemini сервис готов
+2026-03-24 13:36:02,744 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 14:13:14,772 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 14:13:14,774 - gemini - INFO - Gemini сервис готов
+2026-03-24 14:13:14,782 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 14:24:58,609 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 14:24:58,625 - gemini - INFO - Gemini сервис готов
+2026-03-24 14:24:58,625 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 14:24:59,603 - __main__ - INFO - Модуль загружен: bonus_hunt
+2026-03-24 14:25:56,002 - gemini - ERROR - Gemini генерация ошибка: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-24 14:26:39,219 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+2026-03-24 14:26:39,222 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 75, in list_modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+
+2026-03-24 20:44:30,190 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 20:44:30,193 - gemini - INFO - Gemini сервис готов
+2026-03-24 20:44:30,195 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 20:44:30,986 - __main__ - INFO - Модуль загружен: bonus_hunt
+2026-03-24 20:45:05,289 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+2026-03-24 20:45:05,292 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 82, in list_modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+
+2026-03-24 20:45:08,281 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 41
+2026-03-24 20:45:08,283 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "D:\BonusHuntBot\bot.py", line 87, in enable_module
+    _, name = message.text.split(maxsplit=1)
+ValueError: not enough values to unpack (expected 2, got 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 95, in enable_module
+    bot.reply_to(message, "Использование: /enable bonus_hunt")
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 41
+
+2026-03-24 20:48:45,681 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 20:48:45,683 - gemini - INFO - Gemini сервис готов
+2026-03-24 20:48:45,684 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 20:48:46,348 - __main__ - INFO - Модуль загружен: bonus_hunt
+2026-03-24 20:48:54,935 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+2026-03-24 20:48:54,937 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 83, in list_modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+
+2026-03-24 20:49:05,348 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 41
+2026-03-24 20:49:05,351 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "D:\BonusHuntBot\bot.py", line 88, in enable_module
+    _, name = message.text.split(maxsplit=1)
+ValueError: not enough values to unpack (expected 2, got 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 96, in enable_module
+    bot.reply_to(message, "Использование: /enable bonus_hunt")
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 41
+
+2026-03-24 20:49:15,520 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+2026-03-24 20:49:15,522 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 83, in list_modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+
+2026-03-24 20:58:58,212 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 20:58:58,216 - gemini - INFO - Gemini сервис готов
+2026-03-24 20:58:58,217 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 20:58:58,896 - __main__ - INFO - Модуль загружен: bonus_hunt
+2026-03-24 20:59:07,839 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+2026-03-24 20:59:07,842 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 84, in list_modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+
+2026-03-24 20:59:17,666 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 41
+2026-03-24 20:59:17,709 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "D:\BonusHuntBot\bot.py", line 89, in enable_module
+    _, name = message.text.split(maxsplit=1)
+ValueError: not enough values to unpack (expected 2, got 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 97, in enable_module
+    bot.reply_to(message, "Использование: /enable bonus_hunt")
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 41
+
+2026-03-24 21:04:21,452 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 21:04:21,454 - gemini - INFO - Gemini сервис готов
+2026-03-24 21:04:21,454 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 21:04:22,192 - __main__ - INFO - Модуль загружен и включён: bonus_hunt
+2026-03-24 21:04:52,063 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+2026-03-24 21:04:52,065 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 70, in list_modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 28
+
+2026-03-24 21:05:03,293 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 27
+2026-03-24 21:05:03,295 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "D:\BonusHuntBot\bot.py", line 75, in enable_module
+    _, name = message.text.split(maxsplit=1)
+ValueError: not enough values to unpack (expected 2, got 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 82, in enable_module
+    bot.reply_to(message, "Пример: /enable bonus_hunt")
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 27
+
+2026-03-24 21:09:49,438 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 21:09:49,443 - gemini - INFO - Gemini сервис готов
+2026-03-24 21:09:49,444 - __main__ - INFO - Запуск бота...
+2026-03-24 21:09:50,030 - __main__ - INFO - Модуль загружен: bonus_hunt
+2026-03-24 21:10:07,874 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 23
+2026-03-24 21:10:07,876 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 68, in modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 23
+
+2026-03-24 21:10:13,945 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 23
+2026-03-24 21:10:13,948 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1226, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 8822, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\BonusHuntBot\bot.py", line 68, in modules
+    bot.reply_to(message, text)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 5729, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\__init__.py", line 1766, in send_message
+    apihelper.send_message(
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 273, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Olga\AppData\Local\Programs\Python\Python310\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 23
+
+2026-03-24 21:17:26,867 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 21:17:26,916 - gemini - INFO - Gemini сервис готов
+2026-03-24 21:17:26,977 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 21:17:27,745 - __main__ - INFO - Модуль загружен и включён: bonus_hunt
+2026-03-24 21:23:56,568 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 21:23:56,578 - gemini - INFO - Gemini сервис готов
+2026-03-24 21:23:56,579 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 21:23:57,426 - __main__ - INFO - Модуль загружен и включён: bonus_hunt
+2026-03-24 21:27:44,916 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 21:27:44,929 - gemini - INFO - Gemini сервис готов
+2026-03-24 21:27:44,937 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 21:27:45,310 - __main__ - INFO - Модуль загружен и включён: bonus_hunt
+2026-03-24 21:32:30,834 - googlesheets - INFO - ✅ Google Sheets успешно подключена
+2026-03-24 21:32:30,840 - gemini - INFO - Gemini сервис готов
+2026-03-24 21:32:30,841 - __main__ - INFO - Запуск BonusHuntBot для заработка...
+2026-03-24 21:32:31,325 - __main__ - INFO - Модуль загружен и включён: bonus_hunt
